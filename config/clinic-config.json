@@ -1,0 +1,62 @@
+{
+  "clinicName": "My Clinic",
+  "network": {
+    "serverIP": "192.168.1.100",
+    "serverDomain": "clinic.local",
+    "subnet": "192.168.1.0/24",
+    "dnsServer": "192.168.1.1",
+    "gateway": "192.168.1.1"
+  },
+  "services": {
+    "matrixHomeserver": {
+      "port": 8008,
+      "domain": "matrix.clinic.local",
+      "serverName": "clinic.local",
+      "reportStats": "no",
+      "adminUser": "admin",
+      "adminPassword": "CHANGE_ME_STRONG_PASSWORD"
+    },
+    "lanAdminServer": {
+      "httpsPort": 8080,
+      "httpPort": 8081,
+      "pushGatewayPort": 8082
+    },
+    "webAdminPanel": {
+      "port": 52784,
+      "url": "https://clinic.local:8080"
+    }
+  },
+  "security": {
+    "enableSSL": true,
+    "sslCertificatePath": "certs/cert.pem",
+    "sslKeyPath": "certs/key.pem",
+    "sslPfxCertificatePath": "certs/clinic.pfx",
+    "firewallEnabled": true,
+    "allowedIPs": [
+      "192.168.1.0/24"
+    ],
+    "allowedProfiles": [
+      "Private",
+      "Domain"
+    ],
+    "enableRateLimiting": true
+  },
+  "backup": {
+    "enabled": true,
+    "schedule": "daily",
+    "retentionDays": 30,
+    "backupPath": "clinic-data/backups",
+    "include": [
+      "synapse",
+      "app-data",
+      "uploads",
+      "lan-server"
+    ]
+  },
+  "monitoring": {
+    "enabled": true,
+    "logLevel": "info",
+    "logPath": "clinic-data/logs",
+    "metricsEnabled": true
+  }
+}

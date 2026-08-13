@@ -1,0 +1,34 @@
+# Flutter / Dart generated artifacts
+build/
+.dart_tool/
+.flutter-plugins-dependencies
+*.log
+*.dill
+
+# Quarantined regenerable files (old build output, logs, caches)
+XXX/
+
+# Machine-specific Flutter / IDE configuration
+android/local.properties
+ios/Flutter/ephemeral/
+macos/Flutter/ephemeral/
+android/.kotlin/
+.idea/
+*.iml
+
+# Compiled helper binaries (source is kept in scripts/)
+scripts/lan_server.exe
+
+# Local secrets / environment
+integration_test/data/integration_users.env
+
+# Local Synapse homeserver data (created by scripts/start-synapse.ps1)
+synapse-data/
+
+# Release signing material (never commit)
+key.properties
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+    "public_servers": [
+        {
+            "name": "coclinic.com",
+            "website": "https://coclinic.com",
+            "description": "The official CoClinic homeserver.",
+            "reg_method": "oidc",
+            "languages": [
+                "All",
+                "English"
+            ]
+        }
+    ]
+}

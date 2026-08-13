@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "648832686028",
+    "project_id": "coclinic-1",
+    "storage_bucket": "coclinic-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648832686028:android:e10d9b9d8b0e46d166ef69",
+        "android_client_info": {
+          "package_name": "com.coclinic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcMof_Y7mmnHyK10F3kPZe1b5UCNHpZiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

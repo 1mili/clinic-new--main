@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Ines Mansouri and Nouha Mili
+# SPDX-FileCopyrightText: 2026 Contributors to CoClinic
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+description: This file stores settings for Dart & Flutter DevTools.
+documentation: https://docs.flutter.dev/tools/devtools/extensions#configure-extension-enablement-states
+extensions:
+

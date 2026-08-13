@@ -1,0 +1,5 @@
+name: lan_server
+description: Standalone CoClinic LAN HTTP server.
+publish_to: none
+environment:
+  sdk: '>=3.0.0 <4.0.0'

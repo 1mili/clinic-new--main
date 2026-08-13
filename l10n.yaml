@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 Ines Mansouri and Nouha Mili
+# SPDX-FileCopyrightText: 2026 Contributors to CoClinic
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+arb-dir: lib/l10n
+template-arb-file: intl_en.arb
+output-localization-file: l10n.dart
+output-class: L10n
+preferred-supported-locales: ["en"]
+use-deferred-loading: true
+nullable-getter: false

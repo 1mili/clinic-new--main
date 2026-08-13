@@ -1,0 +1,14 @@
+{
+    "public_servers": [
+        {
+            "name": "localhost:8008",
+            "website": "http://localhost:8008",
+            "description": "The local CoClinic homeserver.",
+            "reg_method": "oidc",
+            "languages": [
+                "All",
+                "English"
+            ]
+        }
+    ]
+}
